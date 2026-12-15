@@ -1,9 +1,12 @@
 <template>
   <aside class="portal-closure-banner" aria-label="Informasjon om Kompetanseportalen">
     <p>
-      Fra <strong>31. januar 2027</strong> vil kompetanseportalen ikke lenger være tilgjengelig.
-      Store deler/det meste av innholdet vil være tilgjengelig på Udirs kursportal:
-      <a href="https://kurs.udir.no">kurs.udir.no</a>
+      Fra <strong>25.januar 2027</strong> vil kompetanseportalen ikke lenger være tilgjengelig.
+      Det meste av innholdet vil være tilgjengelig på den nye kurs- og kompetanseportalen:
+      <a href="https://kurs.udir.no">kurs.udir.no</a> fra 27. januar 2027.
+      For å få tilgang til den nye løsningen må kommunen, fylkeskommunen eller skoleeier
+      sørge for nødvendige Feide-tilganger og avtaler. Du kan lese mer om dette
+      <a href="https://www.udir.no/kvalitet-og-kompetanse/digitalisering-skole/udir-og-statped-samler-kurs-og-kompetansepakker/">på denne siden</a>
     </p>
   </aside>
 </template>
